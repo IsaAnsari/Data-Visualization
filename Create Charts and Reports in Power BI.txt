@@ -2,6 +2,22 @@
 AIM: Create Charts and Reports in Power BI.
 _______________________________________________
 
+Power BI is a Business Intelligence (BI) and data
+visualization tool developed by Microsoft. 
+
+It is used to collect, transform, analyze and visualize data from
+different sources. 
+
+It helps organizations convert raw
+data into meaningful information through interactive
+reports and dashboards.
+
+A Power BI report is a collection of one or more pages
+containing visualizations such as charts, tables, maps
+and graphs. Reports help users analyze data from
+different perspectives.
+________________________________________________
+
 Objective: Learn to create basic charts and reports in Power BI by connecting 
 to a dataset, transforming data, and building simple visuals.
 
