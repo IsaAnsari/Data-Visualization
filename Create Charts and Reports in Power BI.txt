@@ -1,0 +1,86 @@
+'''
+AIM: Create Charts and Reports in Power BI.
+_______________________________________________
+
+Objective: Learn to create basic charts and reports in Power BI by connecting 
+to a dataset, transforming data, and building simple visuals.
+
+Dataset: Sample Sales Data
+
+Provide students with a sample dataset (like an Excel file or .csv) with the following columns:
+• Date: Transaction date
+• Product Category: Category of products (e.g., Electronics, Apparel)
+• Product Name: Name of the product
+• Region: Region of sales (e.g., North, South)
+• Sales Amount: Total sales amount for the transaction
+• Units Sold: Number Of units sold
+
+💠Step 1: Import Data into Power BI
+
+1. Open Power Bl Desktop.
+2. Get Data:
+	o GO to Home > Get Data > Excel (Or CSV).
+	o Browse and select the sample dataset file, then click Load.
+3. Preview the Data:
+	o Verify that the data is loaded correctly by navigating to the Data view in Power Bl.
+
+💠Step 2: Data Cleaning (Optional)
+
+• Check if the data needs cleaning. For example, look for any missing values or errors.
+• If required, go to Transform Data to remove any unnecessary rows or columns or rename columns
+if needed.
+
+💠Step 3: Create Simple Visuals
+
+Chart 1: Sales by Product Category (Column Chart)
+
+1. Go to the Report view.
+2. In the Fields pane, check Sales Amount and Product Category.
+3. Power BI will automatically create a bar chart. Change it to a column chart by selecting the
+   Clustered Column Chart icon in the Visualizations pane.
+4. Customize the chart:
+	o Drag Sales Amount to the Y-axis and Product Category to the X-axis.
+	o In the Visualizations pane, adjust formatting options like Data Labels for easy viewing Of values.
+
+Chart 2: Sales Trend Over Time (Line Chart)
+
+1. In the Fields pane, check Date and Sales Amount.
+2. In the Visualizations pane, select the Line Chart icon.
+3. Customize the chart:
+o Drag Date to the X-axis and Sales Amount to the Y-axis.
+o Under Formatting, enable Data Labels and format the chart as needed.
+
+Chart 3: Regional Sales Distribution (Map)
+
+1. Check Region and Sales Amount in the Fields pane.
+2. Select the Map visualization icon in the Visualizations pane.
+3. Customize the map:
+o Drag Region to the Location field and Sales Amount to Size.
+o Enable Location Data in the settings to let Power BI recognize the regions.
+
+💠Step 4: Create a Slicer (Filter)
+
+1. Select the Slicer visualization from the Visualizations pane.
+2. Drag the Product Category field to the Field section of the slicer.
+3. Place the slicer above the charts. This allows users to filter the report 
+based on the selected product category.
+
+💠Step 5: Design the Report Layout
+
+1. Arrange visuals neatly on the report canvas for a clean, organized 100k.
+2. Customize titles, background colors, and font sizes under Formatting to match your desired style.
+
+💠Step 6: Add a Summary Card (Optional)
+
+1. Select the Card visualization from the Visualizations pane.
+2. Drag Sales Amount into the card to show total sales.
+3. Customize the card with a descriptive title, such as Total Sales.
+
+💠Step 7: Publish and Share the Report
+
+1. Save your Power Bl report locally.
+2. Click on Publish in the top-right corner to share it to Power BI Service (cloud).
+3. Choose your workspace, then click Select.
+4. In Power BI Service, you can share the report link or embed it in websites, if needed.
+
+'''
