@@ -1,0 +1,44 @@
+'''
+AIM: Create one-dimensional data using series and perform various operations on it.
+___________________________________________________________________________________
+
+Step 1: Open Power Bl go to Get data and click more
+
+Step 2: Search python and click connect Get Data
+
+Step 3: Python script dialogue box will open type your python code here 
+(Make sure you have python installed in your system)
+
+Step 4: Code:
+
+import pandas as pd
+import numpy as np
+
+data = pd.DataFrame({'values': [10, 20, 30, 40, 50]})
+data['Addition'] = data['values'] + 5
+data['Multiplication'] = data['values'] * 2
+data['Subtraction'] = data['values'] - 10
+data['Division'] = data['values'] / 5
+
+def square(x):
+    return x * x
+
+data['Squared'] = data['values'].apply(square)
+
+statistics = {
+    'Sum': [data['values'].sum()],
+    'Mean': [data['values'].mean()],
+    'Max': [data['values'].max()],
+    'Min': [data['values'].min()]
+}
+
+stats_df = pd.DataFrame(statistics)
+filtered_data = data[data['values'] > 25]
+data_with_nan = pd.DataFrame({'values': [10, 20, np.nan, 40, 50]})
+data_with_nan['Is_NaN'] = data_with_nan['values'].isna()
+data_with_nan['Filled'] = data_with_nan['values'].fillna(0)
+data['Sorted_Ascending'] = data['values'].sort_values().reset_index(drop=True)
+data['Sorted_Descending'] = data['values'].sort_values(ascending=False).reset_index(drop=True)
+output = pd.concat([data, stats_df], axis=1)
+
+'''
