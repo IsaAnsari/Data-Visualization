@@ -1,0 +1,101 @@
+'''
+AIM: Time Intelligence and data analysis Functions with DAX.
+____________________________________________________________
+
+💠Step1: Importing Data Set
+
+1. Load Dataset into Power Bl
+o Open Power BI Desktop.
+o Click on Get Data > Excel and load your dataset.
+
+💠Step 2: Creating a Date Table
+
+Time Intelligence functions require a Date table. If not already available, 
+create a Date table in Power BI:
+1. Go to Mode1ing > New Table.
+2. Enter the DAX formula below to create a Date table with date ranges.
+DAX
+DateTable = CALAENDAR(DATE(2025, 1, 1), DATE(2026, 12, 31))
+
+3. Add calculated columns for Year, Month, Quarter, and Month Name for 
+grouping data by these time periods:
+
+ADDCOLUMNS(
+	CALAENDAR(DATE(2025, 1, 1), DATE(2024, 12, 31)),
+	"Year", YEAR([Date]),
+	"Month", MONTH(1Datel),
+	"Quarter" QUARTER(lDatel),
+	"MonthName", FORMAT([Date]), "MMMM")
+)
+
+4. Mark this table as the Date Table by selecting it in Modeling > Mark as Date Table.
+
+💠Step 3: Calculating Year-To-Date Sales
+
+1. Go to the Modeling tab > New Measure.
+2. Enter the following DAX formula to calculate Year-To-l)ate (YTD) sales:
+DAX
+Measure 2 = TOTALYTD(SUM(Sample_Sales_Data[Sales Amount]), DateTab1e[Datel)
+3. Use Sales YTD in a visual, such as a line chart or table, to see cumulative sales over the year.
+
+💠Step 4 : Calculating Month-To-Date and Quarter-To-Date Sales
+
+1. Create two more measures to calculate MTD and QTD sales.
+DAX
+Sales MTD = TOTAMYTD(SUM(Sample_Sales_Data[Sales Amountl), DateTable[Datel)
+Sales QTD = TOTALQTD(SUM(Sample_Sales_Data[Sales Amountl), DateTablelDatel)
+2. Use these measures to see how sales accumulate over months and quarters
+
+💠Step 5: Year-Over-Year (YoY) Comparison
+
+1. Create a measure to calculate the prior year's sales for cornparison.
+DAX
+Sales Previous Year = CALCULATE(SUM(Sample_Sales_Data[Sales Amount]), SAMEPERIODLASTYEAR(DateTable[Date]))
+2. Create a Year-over-Year growth measure.
+DAX
+YoY Growth = DIVIDE(Sales YTD] - [Sales Previous Year], [Sales Previous Year], 0)
+3. Add YoY Growth to a visual alongside Sales YTD and Sales Previous Year to show growth
+percentages.
+
+💠Step 6: Using DATEADD for Custom Time Shifts
+
+1. The DATEADD function is flexible for shifting dates by any period (days, months, quarters, years).
+DAX
+Sales Last Month = CALCULATE(SUM(Sales[SalesAmount]), DATEADD(DateTable[Date], -1, MONTH))
+2. This formula shifts the date back one month to calculate sales for the previous month.
+
+💠Step 7: ParallelPeriod for Period Offset Comparisons
+
+1. PARALLELPERIOD allows offsets similar to DATEADD, Often used to compare the same period
+across different years.
+DAX
+Sales Two Years Ago = CALCULATE(SUM(Sales[SalesAmount]), PARALLELPERIOD(DateTable[Date], -2, YEAR))
+2. This formula shifts the date back by two years to calculate sales from two years ago.
+
+💠Step 8: Custom Period Aggregations with CALCULATE and FILTER
+
+Sometimes, custom calculations don 't fit predefined DAX functions. Use CALCULATE and FILTER to
+create custom aggregations.
+1. Rolling 3-Month Sales: Calculate the last three months' sales dynamically.
+DAX
+Sales Last 3 Months = 
+    CALCULATE(SUM(Sales[SalesAmount]),
+        DATESINPERIOD(DateTable[Date],
+        LASTDATE(DateTable[Date]), -3, MONTH))
+
+💠Step 9: Adding These Measures to a Power BI Report
+
+1. Visualize each measure in Power BI:
+o Sales YTD,MTD, QTD: Use line charts for trend analysis.
+o Sales Previous Year and YoY Growth: Use bar or line and bar combo charts.
+o Rolling 3-Month Sales: A line chart or KPI card for insights on recent sales trends.
+2. Encourage students to customize visuals by adding slicers for Year, Quarter, and Month.
+
+💠Step 1O: Recap and Analysis
+
+Encourage students to use their DAX measures to analyze:
+. Seasonal trends, such as quarterly and monthly performance.
+. Long-term growth by examining YOY Growth.
+. Recent changes in performance with rolling averages.
+
+'''
