@@ -1,0 +1,41 @@
+'''
+AIM: Creating Geospatial feature maps in Tableau using Geospatial Data.
+_______________________________________________________________________
+
+Steps to Create Geospatial Maps in Tableau
+
+1. Prepare Your Data:
+o Use a dataset that includes geospatial data, such as latitude, longitude, or geographical regions
+(e.g., city names, states, or countries).
+o Ensure the data is clean and organized in a CSV or Excel format.
+
+2. Load Data into Tableau:
+Open Tableau and connect to your dataset by clicking Connect > Text File or Microsoft Excel,
+then select your file.
+
+3. Assign Geographic Roles:
+Tableau Often automatically assigns geographic roles based on column names (e.g., "City
+"Country"). If it doesn't, right-click the field in the Data pane, select Geographic Role, and
+choose the appropriate role.
+
+4. Create a Map View:
+o Drag the geographic field (e.g., City or Country) onto the Rows or Columns shelf.
+o Tableau will automatically generate a map with data points.
+
+5. Enhance the Map with Data
+o Drag a measure (e.g., Sales, Population) to Color or Size on the Marks card to visualize data
+distribution.
+o Use the Filter card to focus on specific regions or categories.
+
+6. Customize the Map
+o Click Map > Map Layers to adjust map styles, such as borders, terrain, or dark mode.
+o Add tooltips, labels, or additional measures for a richer display.
+
+7. Analyze Geospatial Features:
+o Use Tableau's Analytics pane to overlay trends or clusters.
+o Implement filters to allow interactive exploration of the data.
+
+8. Save and Share:
+o Save your workbook or export it as a packaged workbook (.twbx) to include data and visualization.
+
+'''
