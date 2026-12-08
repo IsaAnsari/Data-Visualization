@@ -2,6 +2,15 @@
 AIM: Create one-dimensional data using series and perform various operations on it.
 ___________________________________________________________________________________
 
+Power BI is a Business Intelligence (BI) and data
+visualization tool developed by Microsoft. 
+It is used to collect, transform, analyze and visualize data from
+different sources. 
+It helps organizations convert raw
+data into meaningful information through interactive
+reports and dashboards.
+_______________________________________________________________________
+
 Step 1: Open Power Bl go to Get data and click more
 
 Step 2: Search python and click connect Get Data
