@@ -2,6 +2,23 @@
 AIM: Create Dashboard and Storytelling using tableau.
 _____________________________________________________
 
+Tableau is a Business Intelligence and data
+visualization tool used to analyse data and create
+interactive charts, dashboards and reports.
+
+It converts raw data into meaningful visual
+representations, helping users identify trends,
+patterns and relationships.
+
+- Worksheet:- A Worksheet is a basic working area in Tableau where users create
+individual charts
+- Dashboard:- A Dashboard is a collection of multiple Worksheets.
+- Story:- A Story in Tableau is a collection of Worksheets and Dashboards.
+- Workbook:- A Workbook is a complete file in Tableau. It stores all the
+Worksheets, Dashboards and Stories created by the user.
+_______________________________________________________
+
+
 [1] Prepare Your Data
 Use a dataset with multiple dimensions and measures (e.g., sales, region, category, profit).
 Example dataset: Sales Performance Data.xlsx
