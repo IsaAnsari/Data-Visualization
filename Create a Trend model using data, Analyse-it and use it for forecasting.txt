@@ -2,6 +2,19 @@
 AIM: Create a Trend model using data, Analyse-it and use it for forecasting.
 ____________________________________________________________________________
 
+Tableau is a Business Intelligence and data
+visualization tool used to analyse data and create
+interactive charts, dashboards and reports.
+It converts raw data into meaningful visual
+representations, helping users identify trends,
+patterns and relationships.
+
+• What is time-series data? Data collected or recorded 
+sequentially over time intervals (days, months, years).
+• What is a trend in time-series data? The long-term upward, 
+downward, or flat movement in data over time.
+______________________________________________________________________________
+
 [1] Prepare the Dataset
 
 We will create a simple dataset containing monthly sales data for two years. 
