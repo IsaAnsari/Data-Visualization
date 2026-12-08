@@ -1,0 +1,74 @@
+'''
+AIM: Create Dashboard and Storytelling using tableau.
+_____________________________________________________
+
+[1] Prepare Your Data
+Use a dataset with multiple dimensions and measures (e.g., sales, region, category, profit).
+Example dataset: Sales Performance Data.xlsx
+____________________________________________________________________
+Region	 Product Category   Sales ($)	Profit ($)	Month
+____________________________________________________________________
+North	 Electronics	    150000	30000		January 2024
+South	 Furniture	    90000	10000		February 2024
+East	 Apparel            120000	25000		March 2024
+West	 Electronics	    170000	35000		April 2024
+____________________________________________________________________
+
+[2] Load the Data
+
+1. Open Tableau and click Connect > Microsoft Excel or another format.
+2. Choose your file and load the data.
+
+[3] Create Sheets for the Dashboard
+
+• Sheet 1: Sales by Region
+- Drag Region to Rows and Sales to Columns.
+- Add Sales to the Color shelf for a heat map effect.
+- Use a bar or pie chart.
+
+• Sheet 2: p ront by Product Category
+- Drag Product Category to Rows and Profit to Columns.
+- Choose a tree map for better visualization.
+
+• Sheet3: Monthly Trends
+- Drag Month to Columns and Sales to Rows.
+- Choose a line chart to show trends over time.
+
+[4] Build the Dashboard
+
+1. Go to the Dashboard tab.
+2. Drag and drop your created sheets (e.g., Sheet 1, Sheet 2) into the dashboard.
+3. Add filters (e.g. , Region filter) for interactivity:
+Drag the filter to the dashboard for user input.
+4. Customize:
+Add text boxes, titles, or images.
+Adjust the layout for clarity.
+
+Steps to Create a Story in Tableau
+
+[1] Prepare a Story
+
+l. Click Story in the Tableau toolbar.
+2. Select New Story.
+
+[2] Add Sheets to the Story
+
+1. Drag dashboard views or individual sheets to the story area.
+2. Add captions to explain insights for each step _
+
+[3] Customize the Story
+
+1. Adjust the size and layout of each story point.
+2. Add annotations to highlight key findings.
+
+[4] Save and Share
+1. Save the workbook as .twbx to include data and visuals.
+2. Export as PDF or share on Tableau Public for easy access.
+
+https://public.tableau.com/app/profile/mansi.gotta/viz/Book1_17363377098700/Story1?publish=yes
+
+
+
+
+
+'''
