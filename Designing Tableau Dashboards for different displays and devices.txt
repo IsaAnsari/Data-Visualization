@@ -2,6 +2,22 @@
 AIM: Designing Tableau Dashboards for different displays and devices.
 _____________________________________________________________________
 
+Tableau is a Business Intelligence and data
+visualization tool used to analyse data and create
+interactive charts, dashboards and reports.
+
+It converts raw data into meaningful visual
+representations, helping users identify trends,
+patterns and relationships.
+
+- Worksheet:- A Worksheet is a basic working area in Tableau where users create
+individual charts
+- Dashboard:- A Dashboard is a collection of multiple Worksheets.
+- Story:- A Story in Tableau is a collection of Worksheets and Dashboards.
+- Workbook:- A Workbook is a complete file in Tableau. It stores all the
+Worksheets, Dashboards and Stories created by the user.
+___________________________________________________________________
+
 [1] Dashboard Creation Basics
 
 1. Open Tableau Desktop and create a new workbook.
