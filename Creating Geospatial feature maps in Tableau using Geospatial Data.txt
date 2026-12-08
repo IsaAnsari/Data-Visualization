@@ -2,6 +2,16 @@
 AIM: Creating Geospatial feature maps in Tableau using Geospatial Data.
 _______________________________________________________________________
 
+Tableau is a Business Intelligence and data
+visualization tool used to analyse data and create
+interactive charts, dashboards and reports.
+It converts raw data into meaningful visual
+representations, helping users identify trends,
+patterns and relationships.
+
+Geospatial data is information tied to a physical location on Earth.
+___________________________________________________________________
+
 Steps to Create Geospatial Maps in Tableau
 
 1. Prepare Your Data:
