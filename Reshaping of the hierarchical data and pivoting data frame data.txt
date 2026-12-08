@@ -2,6 +2,20 @@
 AIM: Perform Reshaping of the hierarchical data and pivoting data frame data.
 _______________________________________________________________________________
 
+Power BI is a Business Intelligence (BI) and data
+visualization tool developed by Microsoft. 
+
+It is used to collect, transform, analyze and visualize data from
+different sources. 
+
+It helps organizations convert raw
+data into meaningful information through interactive
+reports and dashboards.
+
+Data reshaping means changing the layout or structure of a DataFrame 
+(rows and columns) without changing the actual data values
+___________________________________________________________________________
+
 Step 1: Open Power BI go to Get data and click more
 
 Step 2: Search python and click connect Get Data
