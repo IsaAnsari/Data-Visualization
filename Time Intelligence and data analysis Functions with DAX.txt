@@ -2,6 +2,18 @@
 AIM: Time Intelligence and data analysis Functions with DAX.
 ____________________________________________________________
 
+Power BI is a Business Intelligence (BI) and data
+visualization tool developed by Microsoft. 
+It is used to collect, transform, analyze and visualize data from
+different sources. 
+It helps organizations convert raw
+data into meaningful information through interactive
+reports and dashboards.
+
+DAX stands for Data Analysis Expressions. It is a
+formula and expression language used in Power BI.
+_________________________________________________________________
+
 💠Step1: Importing Data Set
 
 1. Load Dataset into Power Bl
