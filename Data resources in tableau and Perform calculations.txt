@@ -1,0 +1,84 @@
+'''
+AIM: Connecting and extracting with various data resources in 
+tableau and Perform calculations and creating parameters in Tableau.
+____________________________________________________________________
+
+
+💠[l] Connecting to Data Sources
+
+Steps:
+
+Open Tableau:
+On the "Connect" pane, select your data source (e.g., Excel, CSV, SQL Server, etc.).
+
+2. Connect to a File:
+
+Choose Microsoft Excel for an example.
+Browse to the desired file and click Open.
+
+3. Preview the Data:
+
+The data preview will appear. Drag the sheet to the canvas.
+
+4. Extract Data:
+
+In the top-right corner of the data source screen, choose Extract.
+Click on Sheet 1 to proceed.
+
+💠[2] Creating Calculations
+
+Calculations in Tableau are used for custom computations or field transformations.
+
+Example 1: Calculated Field
+
+1. Go to the Data Pane (left sidebar) and right-click.
+2. Select Create Calculated Field.
+3. Give it a name (e.g., "Sales Growth").
+4. Enter the formula:
+(SUM([Current Year Sales]) - SUM([Previous Year Sales])) / SUM([Previous Year Sales])
+(SUM([Sales]) - LOOKUP(SUM([Sales]), -1)) / LOOKUP(SUM([Sales]), -1)
+5. Click OK.
+
+Example 2: Conditional Calculation
+1. Create another calculated field, name it "Category Performance".
+2. Use the following formula:
+
+IF SUM([Sales]) > 100000 THEN "High"
+ELSEIF SUM([Sales]) > 50000 THEN "Medium"
+ELSE "Low"
+END
+
+💠[3] Creating Parameters
+
+Parameters let users dynamically control values.
+Example: Dynamic Sales Filter
+1. Go to the Data Pane and right-click.
+2. Choose Create Parameter.
+3. Name the parameter (e.g., "Sales Threshold").
+4. Set the following:
+- Data Type: Float
+- Current Value: 50000
+- Allowable Values: Range
+- Minimum: 10000
+- Maximum: 200000
+- step Size: 10000
+
+5. Click 0K
+6. Create a calculated field using this parameter:
+
+IF SUM([Sales]) > [Sales Threshold] THEN "Above Threshold"
+ELSE "Below Threshold"
+END
+
+Add the parameter to your dashboard and observe the interactivity.
+
+💠[4] Visualizing Data
+
+1. Drag dimensions and measures to Rows and Columns for visualizations.
+2. Use filters, marks, and colors to enhance the chart.
+Custom fields:
+1. Sales Growth
+2. Category Performance
+3. Sales Threshold
+
+'''
