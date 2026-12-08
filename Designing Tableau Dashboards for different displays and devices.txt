@@ -1,0 +1,51 @@
+'''
+AIM: Designing Tableau Dashboards for different displays and devices.
+_____________________________________________________________________
+
+[1] Dashboard Creation Basics
+
+1. Open Tableau Desktop and create a new workbook.
+2. Click Dashboard > New Dashboard.
+3. In the dashboard pane:
+Set the Size dropdown to Automatic or a specific size like Desktop (1024 x 768).
+
+[2] Adding Content to the Dashboard
+
+1. Drag and drop Sheets (visualizations) onto the dashboard canvas.
+2. Arrange the components (e.g., charts, filters, legends) to fit the design goals.
+
+Dashboard
+
+[3] Enabling Device-Specific Dashboards
+
+1. In the Dashboard Pane, click Device Preview.
+2. Select Add a Device Layout.
+3. Choose from the available devices:
+	- Phone		- Tablet	- Desktop
+4. Customize each layout:
+Phone Layout:
+- Adjust for narrow screens by stacking charts vertically.
+- Remove unnecessary elements to keep it simple.
+
+Tablet Layout:
+- Use moderate-sized elements.
+- Balance interactivity and detail.
+
+Desktop Layout:
+- Add full-sized visuals and interactive features.
+
+[4] Best Practices for Responsive Design
+
+• Use containers (horizontal or vertical) for better alignment and spacing.
+• Optimize font sizes and colors for readability across devices.
+• Avoid overcrowding the dashboard by prioritizing key metrics.
+• Test on actual devices to ensure usability.
+
+[5] Exporting and Sharing
+
+1. Save the workbook as a .twbx file to include data.
+2. Publish to Tableau Server or Tableau Public for accessibility across devices.
+
+https://public.tableau.com/app/profile/mansi.gotta/viz/prac7_17362759279920/Dashboard1?publish=yes
+
+'''
