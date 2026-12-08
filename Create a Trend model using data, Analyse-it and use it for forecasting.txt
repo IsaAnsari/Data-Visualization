@@ -1,0 +1,63 @@
+'''
+AIM: Create a Trend model using data, Analyse-it and use it for forecasting.
+____________________________________________________________________________
+
+[1] Prepare the Dataset
+
+We will create a simple dataset containing monthly sales data for two years. 
+This data will serve as the foundation for trend analysis.
+
+[2] Load Data into the Tool
+
+• In Tableau: Import the dataset by connecting to the CSV file.
+• In Analyze-it (Excel Add-in): Open the CSV file in Excel and use Analyze-it to build the mode
+
+[3] Visualize the Trend
+
+In Tableau:
+1. Drag Date to the Columns shelf (ensure it is set to "Month-year").
+2. Drag Sales to the Rows shelf.
+3. Use a Line Chart to show the trend over time.
+
+In Analyze-it:
+1. Highlight the date and sales columns.
+2. Use Analyze-it > Regression to analyze the trend.
+
+[4] Add a Trend Line
+
+In Tableau:
+1. Right-click on the chart and select Trend Line > Show Trend Lines.
+2. Choose the type oftrend model (Linear, Logarithmic, or Polynomial).
+
+In Analyze-it:
+1. Aner running the regression, view the output for the trend equation (e.g., y — mx + c).
+
+[5] Forecast Future Values
+
+In Tableau:
+1. Right-click on the chart and choose Forecast > Show Forecast.
+2. Customize the forecast length (e.g., 6 months).
+3.Analyze the confidence interval and projected values.
+
+Options Used to Create Forecasts
+
+Timeseries: Year of Month
+Measures: Sum Of Sales
+
+Forecast forward:
+
+Forecast based on: January 2022 — November 2023
+Ignore last: 1 month (December 2023)
+Seasonal pattern: None (Not enough data to search for a seasonal pattern recurring every 12 Months)
+
+In Analyze-it:
+1. Use the trend equation from the regression output.
+2. Add future dates in Excel and compute forecasts using the equation.
+=FORECAST(x, known_y's, known_x's)
+
+[6] Interpret the Results
+
+Observe the overall trend (e.g., increasing or decreasing).
+Discuss the reliability ofthe forecast based on historical data.
+
+'''
