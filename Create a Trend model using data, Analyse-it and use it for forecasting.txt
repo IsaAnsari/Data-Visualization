@@ -13,6 +13,8 @@ patterns and relationships.
 sequentially over time intervals (days, months, years).
 • What is a trend in time-series data? The long-term upward, 
 downward, or flat movement in data over time.
+- Forecasting uses historical data to estimate future
+values.
 ______________________________________________________________________________
 
 [1] Prepare the Dataset
