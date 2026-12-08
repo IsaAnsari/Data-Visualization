@@ -3,6 +3,13 @@ AIM: Connecting and extracting with various data resources in
 tableau and Perform calculations and creating parameters in Tableau.
 ____________________________________________________________________
 
+Tableau is a Business Intelligence and data
+visualization tool used to analyse data and create
+interactive charts, dashboards and reports.
+It converts raw data into meaningful visual
+representations, helping users identify trends,
+patterns and relationships.
+__________________________________________________________
 
 💠[l] Connecting to Data Sources
 
